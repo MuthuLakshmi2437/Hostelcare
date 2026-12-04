@@ -1,0 +1,16 @@
+{
+  "name": "hostelcare",
+  "version": "1.0.0",
+  "description": "HostelCare - Digital Hostel Complaint Management System for Anna Adarsh Girls Hostel",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n \"SERVER,CLIENT\" -c \"blue,teal\" \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "seed": "npm run seed --prefix server",
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
